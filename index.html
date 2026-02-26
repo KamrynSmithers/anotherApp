@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nightwatcher</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./script.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Figtree:ital,wght@0,300..900;1,300..900&family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <div id="loadingScreen">
+    <p id="popcorn">NIGHTWATCHER</p>
+  </div>
+<section id="bottomNav">
+            
+
+        <a href="#" class="bookPic" onclick="goHome()">
+          <div id="booksIcon"><h1 id="nightWord">NIGHTWATCHER</h1></div>
+        </a>
+
+        <input type="text" id="searchInput" class="topContent underline-hover" placeholder="Search Thousands of Movies…">        <ul class="mainNavLinks">
+
+    
+            <li id="contact" class="topContent underline-hover">
+              <section id="dropIt" class="topContent underline-hover">
+               <label id="genresLabel" class="topContent underline-hover">
+              GENRES</label>
+<select id="genreDd" name="genreDdName">
+      <option value=""> </option>
+    <option value="">HOME</option>
+    <option value="action">Action</option>
+    <option value="comedy">Comedy</option>
+    <option value="drama">Drama</option>
+    <option value="horror">Horror</option>
+    <option value="scifi">Sci-Fi</option>
+    <option value="thriller">Thriller</option>
+</select>
+                    </section>
+            </li>
+            <li class="topContent underline-hover">
+    <a href="#" onclick="getTopRated()">TOP RATED</a>
+</li>
+<li class="topContent underline-hover">
+    <a href="#" onclick="getNowPlaying()">NOW PLAYING</a>
+</li>
+        </ul>
+    
+
+
+
+
+  <main>
+    <h2>Trending Movies</h2>
+    <div id="movieDiv" class="grid"></div>
+<h2>New Horror Movies</h2>
+<div id="horrorDiv" class="grid"></div>
+    <h2>Favorites</h2>
+    <div id="favoritesDiv" class="grid"></div>
+  </main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modalStuff">
+      <span id="closeModal">&times;</span>
+      <div id="modalDetails"></div>
+    </div>
+  </div>
+
+  <footer><p id="linkedin">CHECK OUT OUR LINKEDINS: <a id="move" class="linkD"href= https://www.linkedin.com/in/kamryn-smithers-3940a31a7> KAMRYN SMITHERS.. </a><a class="linkD" href="https://www.linkedin.com/in/sir-shallen-ashford-13045020b/"> SHALLEN ASHFORD.. </a><a class="linkD"href="https://www.linkedin.com/in/mugeta-mugeta-68b486245/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BJ8wbcaAlRKSFak9HIL0Rug%3D%3D">MUGETA MUGETA..</a></p></footer>
+</body>
+</html>
