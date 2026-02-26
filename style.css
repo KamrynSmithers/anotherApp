@@ -457,6 +457,12 @@ html, body {
     overflow: hidden;
   }
 
+#modalDetails img {
+    width: 80px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+
   #searchInput {
     width: 90%;
     max-width: 90%;
@@ -497,9 +503,9 @@ html, body {
   }
 
   .modalStuff {
-    width: 95vw;
+    width: 90vw;
     max-height: 90vh;
-    padding: 12px;
+    margin: 50px;
   }
 
   .modalStuff iframe {
